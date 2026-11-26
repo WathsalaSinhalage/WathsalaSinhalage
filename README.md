@@ -1,10 +1,9 @@
 <h1 align="center">Hi 👋, I'm Wathsala Sinhalage</h1>
 
 - 🎓 4th year BSc (Hons) in Information and Communication Technology at SLIIT
-- 🌱 Currently learning: <!-- ADD: e.g., Next.js, Docker, Cloud Computing -->
+- 🌱 Currently learning: Cloud Computing, 
 - 🛠️ Building: <!-- ADD: e.g., full-stack apps, REST APIs, my final year project -->
-- 💡 Interested in: <!-- ADD: e.g., web development, cybersecurity, data analytics -->
-- 📫 Reach me at: **<!-- ADD: your email address here -->**
+- 💡 Interested in: Business Analysis, Data Analytics
 
 ---
 
@@ -32,9 +31,9 @@
 
 <!-- ADD: replace YOUR_GITHUB_USERNAME with your GitHub username in both links below -->
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WathsalaSinhalage&layout=compact&theme=tokyonight" />
 </p>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=WathsalaSinhalage&show_icons=true&theme=tokyonight" />
 </p>
