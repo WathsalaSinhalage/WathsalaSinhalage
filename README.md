@@ -12,7 +12,7 @@
 
 <!-- ADD: replace the empty links (...) below with your own profile URLs -->
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)]()
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/wathsala-sinhalage-07b78a28a/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-%2312100E.svg?style=flat&logo=github&logoColor=white)]()
 
