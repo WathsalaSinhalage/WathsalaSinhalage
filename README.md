@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Wathsala Sinhalage</h1>
 
 - 🎓 4th year BSc (Hons) in Information and Communication Technology at SLIIT
-- 🌱 Currently learning: Cloud Computing, 
-- 🛠️ Building: <!-- ADD: e.g., full-stack apps, REST APIs, my final year project -->
 - 💡 Interested in: Business Analysis, Data Analytics
 
 ---
