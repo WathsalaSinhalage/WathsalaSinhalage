@@ -1,23 +1,40 @@
-# Hi 👋 I'm Wathsala
+<h1 align="center">Hi 👋, I'm Wathsala Sinhalage</h1>
 
-🎓 Information Technology Undergraduate at SLIIT
+- 🎓 4th year BSc (Hons) in Information and Communication Technology at SLIIT
+- 🌱 Currently learning: <!-- ADD: e.g., Next.js, Docker, Cloud Computing -->
+- 🛠️ Building: <!-- ADD: e.g., full-stack apps, REST APIs, my final year project -->
+- 💡 Interested in: <!-- ADD: e.g., web development, cybersecurity, data analytics -->
+- 📫 Reach me at: **<!-- ADD: your email address here -->**
 
-💻 Interested in:
-- Business Analysis
-- Data Analytics
+---
 
-🌱 Currently Learning:
-- Playwright
+### 🌐 Connect with Me:
 
-- Business Analysis
+<!-- ADD: replace the empty links (...) below with your own profile URLs -->
 
-📫 Reach me:
-- LinkedIn: https://www.linkedin.com/in/wathsala-sinhalage-07b78a28a/
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)]()
 
-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=WathsalaSinhalage&show_icons=true)
-- ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=WathsalaSinhalage&layout=compact)
+[![GitHub](https://img.shields.io/badge/GitHub-%2312100E.svg?style=flat&logo=github&logoColor=white)]()
 
-- ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+---
+
+### 🛠️ Languages and Tools:
+
+<!-- ADD/REMOVE: edit the icon list to match the skills you actually use.
+     Full icon list: https://skillicons.dev -->
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript,react,nodejs,html,css,java,python,mysql,git,figma" />
+</p>
+
+---
+
+### 📊 GitHub Stats:
+
+<!-- ADD: replace YOUR_GITHUB_USERNAME with your GitHub username in both links below -->
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" />
+</p>
